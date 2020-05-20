@@ -12,7 +12,8 @@ There's a known bug in the IPFS-Client which leaves your client in a very bad co
 
 It's often triggered when the network setup changes or there are small outages in the Wifi connection.
 
-https://github.com/ipfs/go-ipfs/issues/7211
+[ipfs/go-ipfs#7211](https://github.com/ipfs/go-ipfs/issues/7211)
+
 
 ### You haven't turned on `pubsub` and `namesys-pubsub`
 
