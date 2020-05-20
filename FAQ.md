@@ -30,3 +30,20 @@ Especially on the first download(s), like the database files, IPFS has some trou
 ### The cluster might have a known issue
 
 Take a look at the [Status-Page](https://github.com/RubenKelevra/pacman.store/wiki/Status,-Announcements-&-Maintenance). If no issue is known, feel free file a [bugreport](https://github.com/RubenKelevra/pacman.store/issues/new/choose)
+
+## Following the cluster: Why does the initial sync with the cluster take so long?
+
+### This is a limitation by ipfs-cluster
+
+Currently, every update on the mirror is two commits to the cluster-pinset (one remove and one add). Since the full history of elements has to be traversed, this will take a while, until your cluster-follower has caught up.
+
+The processing only runs through the metadata of the cluster, so only the latest version of the data in the cluster has to be downloaded, not each and every package which was once part of the cluster.
+
+This limitation will soon be removed, reducing the commits (probably) one commit for each update of the mirror, regardless how many packages have been modified at once.
+
+See:
+[ipfs/ipfs-cluster#1008](https://github.com/ipfs/ipfs-cluster/issues/1008)
+and
+[ipfs/ipfs-cluster#1018](https://github.com/ipfs/ipfs-cluster/issues/1018)
+
+
