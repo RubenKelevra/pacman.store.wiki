@@ -47,4 +47,10 @@ See:
 and
 [ipfs/ipfs-cluster#1018](https://github.com/ipfs/ipfs-cluster/issues/1018)
 
+## My IPFS client uses too much memory
 
+### You have enabled QUIC
+
+QUIC is currently not fully stable (thus being marked as experimental). It's recommended to disable QUIC for now (status: 0.5.1).
+
+See [ipfs/go-ipfs#7211](https://github.com/ipfs/go-ipfs/issues/7211)
