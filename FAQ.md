@@ -47,10 +47,26 @@ See:
 and
 [ipfs/ipfs-cluster#1018](https://github.com/ipfs/ipfs-cluster/issues/1018)
 
-## My IPFS client uses too much memory
+## My IPFS-client uses too much memory
 
 ### You have enabled QUIC
 
 QUIC is currently not fully stable (thus being marked as experimental). It's recommended to disable QUIC for now (status: 0.5.1).
 
 See [ipfs/go-ipfs#7211](https://github.com/ipfs/go-ipfs/issues/7211)
+
+## My IPFS-client uses too much storage
+
+### Enable GC
+
+It's recommended to enable the garbage collector, to avoid filling more storage than configured. Else you would have to run the garbage collector manually with `ipfs repo gc`.
+
+### Reduce the configured maximum disk space
+
+IPFS uses by default a maximum of ~9GB disk space. To reduce this, you can change the configuration with for example:
+
+`ipfs config --json Datastore.StorageMax '"8GB"'`
+
+_This config change requires a restart of the IPFS-daemon._
+
+
