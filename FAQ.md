@@ -71,7 +71,7 @@ _This config change requires a restart of the IPFS-daemon._
 
 ### You're using the badger datastore
 
-The badger datastore is a fast database that can be used instead of the normal flat-fs configuration. Currently, IPFS doesn't fully clean up old elements, so the datastore might grow without a limit (since the garbage collector cannot regain any disk space).
+The badger datastore uses a fast database instead of the normal flat-fs configuration. Currently, IPFS doesn't fully clean up old elements, so the datastore might grow without a limit (since the garbage collector cannot regain any disk space).
 
 This issue has been reported and is currently looked into by the IPFS-developers:
 
