@@ -49,7 +49,7 @@ and
 
 ## My IPFS-client uses too much memory
 
-### You have enabled QUIC
+### You have enabled QUIC (version 0.5.x)
 
 QUIC is currently not fully stable (thus being marked as experimental). It's recommended to disable QUIC for now (status: 0.5.1).
 
