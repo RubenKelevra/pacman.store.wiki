@@ -1,6 +1,8 @@
 # Status
 
-No issues reported.
+Cluster version 0.12.1 and 0.13 seems to be incompatible. Bug is reported [here](https://github.com/ipfs/ipfs-cluster/issues/1145)
+
+Please update your cluster-followers to 0.13.
 
 <!-- Import is currently suspended, due to maintenance. -->
 
