@@ -6,6 +6,7 @@ No issues reported.
 
 # Announcements
 
+Currently, the cluster has degraded performance due to some debug code running in the background.
 
 # Maintenance log
 
