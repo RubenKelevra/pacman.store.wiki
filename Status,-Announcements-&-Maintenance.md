@@ -1,16 +1,21 @@
 # Status
 
-Cluster version 0.12.1 and 0.13 seems to be incompatible. Bug is reported [here](https://github.com/ipfs/ipfs-cluster/issues/1145)
-
-Please update your cluster-followers to 0.13.
-
-<!-- Import is currently suspended, due to maintenance. -->
+Import is currently suspended, due to maintenance.
 
 # Announcements
 
-Currently, the cluster has degraded performance due to some debug code running in the background.
+Cluster version 0.12.1 and 0.13 seem to be incompatible. The bug is reported [here](https://github.com/ipfs/ipfs-cluster/issues/1145)
+
+Please update your cluster-followers to 0.13.
 
 # Maintenance log
+
+## 2020-06-01T16:20:36+00:00 - TBA
+
+* replaying the last 2 month of updates (there were some consistency issues)
+* updating system
+* rebooting for a hypervisor update
+* virtual hard drive optimizations
 
 ## 2020-05-26T07:31:02+00:00 - 2020-05-26T09:12:15+00:00
 
