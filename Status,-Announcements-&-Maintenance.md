@@ -1,8 +1,10 @@
 # Status
 
-No issues reported.
+Cluster operation currently suspended, due to maintenance by the hosting provider of the import server. Please use a different mirror for the time beeing. 
 
 <!-- Import is currently suspended, due to maintenance. -->
+
+<!-- No issues reported. -->
 
 # Announcements
 
