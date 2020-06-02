@@ -14,12 +14,16 @@ Please update your cluster-followers to 0.13.
 
 # Maintenance log
 
+## 2020-06-02T03:09:58+00:00 - TBA
+
+* virtual hard drive optimization
+
 ## 2020-06-01T16:20:36+00:00 - 2020-06-02T00:10:20+00:00
 
 * replaying the last 2 month of updates (there were some consistency issues)
 * updating system
 * rebooting for a hypervisor update
-* ~~virtual hard drive optimizations~~
+* ~~virtual hard drive optimization~~
 
 ## 2020-05-26T07:31:02+00:00 - 2020-05-26T09:12:15+00:00
 
