@@ -1,10 +1,8 @@
 # Status
 
-Cluster operation currently suspended, due to maintenance by the hosting provider of the import server. Please use a different mirror for the time beeing. 
+No issues reported.
 
 <!-- Import is currently suspended, due to maintenance. -->
-
-<!-- No issues reported. -->
 
 # Announcements
 
@@ -14,7 +12,7 @@ Please update your cluster-followers to 0.13.
 
 # Maintenance log
 
-## 2020-06-02T03:09:58+00:00 - TBA
+## 2020-06-02T03:09:58+00:00 - 2020-06-04T015:37:58+00:00
 
 * virtual hard drive optimization
 
