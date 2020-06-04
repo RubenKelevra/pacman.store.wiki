@@ -4,6 +4,8 @@ No issues reported.
 
 <!-- Import is currently suspended, due to maintenance. -->
 
+Short outage expected in the next 24h as the import server will be migrated from one hypervisor to another one. (2020-06-04T18:26:57+00:00 to 2020-06-05T18:26:57+00:00)
+
 # Announcements
 
 Cluster version 0.12.1 and 0.13 are incompatible.
