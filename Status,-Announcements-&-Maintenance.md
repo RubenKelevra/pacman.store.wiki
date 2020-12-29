@@ -1,6 +1,6 @@
 # Status
 
-No issues reported.
+Experiencing two bugs in the RC of 0.8. See https://github.com/ipfs/go-ipfs/issues/7845 and https://github.com/ipfs/go-ipfs/issues/7844. Therefore offline until they are fixed.
 
 <!-- Import is currently suspended, due to maintenance. -->
 
