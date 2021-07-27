@@ -1,8 +1,6 @@
 # Status
 
-Currently experiencing the IPFS-bug [#8195](https://github.com/ipfs/go-ipfs/issues/8195) in irregular intervals.
-
-<!-- No issues reported. -->
+No issues reported.
 
 <!-- Import is currently suspended, due to maintenance. -->
 
