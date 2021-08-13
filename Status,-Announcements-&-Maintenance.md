@@ -1,8 +1,6 @@
 # Status
 
-Import is currently suspended, due to maintenance.
-
-<!-- No issues reported. -->
+<!-- Import running -->
 
 # Announcements
 
