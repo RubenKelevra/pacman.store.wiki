@@ -1,6 +1,6 @@
 # Status
 
-Import running
+IPFS and Cluster Daemon temporarily paused for maintenance purposes. 
 
 # Announcements
 
