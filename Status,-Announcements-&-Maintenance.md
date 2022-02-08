@@ -1,6 +1,6 @@
 # Status
 
-IPFS and Cluster Daemon temporarily paused for maintenance purposes. 
+IPFS and Cluster Daemon are up and running.
 
 # Announcements
 
