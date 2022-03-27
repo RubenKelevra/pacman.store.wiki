@@ -1,8 +1,8 @@
 # Status
 
-Maintenance started at 12:00 on March the 27th
+<!-- Maintenance started at 12:00 on March the 27th -->
 
-<!-- IPFS and Cluster-Daemon are up and running. -->
+IPFS and Cluster-Daemon are up and running.
 
 # Announcements
 
