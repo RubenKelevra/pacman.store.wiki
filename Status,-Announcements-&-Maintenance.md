@@ -6,6 +6,10 @@ IPFS and Cluster-Daemon are up and running.
 
 # Announcements
 
+## Version 1.0 of IPFS-Cluster was installed (2022-04-26)
+
+As version 1.0 is not compatible with other version, it is needed to upgrade your systems if you want to take part in the collaborative cluster.
+
 ## A new version of this cluster was released (2020-07-07)
 
 The old cluster will unpin all pins and shut down in the next days.
