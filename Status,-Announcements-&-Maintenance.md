@@ -1,8 +1,10 @@
 # Status
 
-<!-- Maintenance started at 22:00 on May the 08th -->
+Maintenance started at 01:00 on May the 18th
 
-IPFS and Cluster-Daemon are up and running.
+Current status:
+
+IPFS and Cluster-Daemon are up and running. **But import job is halted for a cleanup of the storage.**
 
 # Announcements
 
