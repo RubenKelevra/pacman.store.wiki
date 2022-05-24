@@ -1,8 +1,6 @@
 # Status
 
-```diff
-- Investigating a sync issue
-```
+![Investigating a sync issue](http://placehold.it/size/background-hex/foreground-hex?text=Investigating%20a%20sync%20issue)
 
 <!-- Maintenance started at 01:00 on May the 18th -->
 
