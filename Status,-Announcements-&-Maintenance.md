@@ -1,5 +1,7 @@
 # Status
 
+![](https://via.placeholder.com/15/FF0000/FFFFFF?text=+) `Investigating a sync issue`
+
 <!-- Maintenance started at 01:00 on May the 18th -->
 
 IPFS and Cluster-Daemon are up and running.
