@@ -1,10 +1,10 @@
 # Status
 
-![Investigating a sync issue](http://placehold.it/size/background-hex/foreground-hex?text=Investigating%20a%20sync%20issue)
+Not available due to bug: https://github.com/ipfs/go-ipfs/issues/8694
 
 <!-- Maintenance started at 01:00 on May the 18th -->
 
-IPFS and Cluster-Daemon are up and running.
+<!-- IPFS and Cluster-Daemon are up and running. -->
 
 # Announcements
 
